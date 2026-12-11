@@ -8,22 +8,22 @@ export default function App() {
 
   return (
     <View>
-      <Text>UETS</Text>
-      <Text>Bienvenido</Text>
+      <Text>AGENDA 67</Text>
+      <Text>Estudiante: Junior Pesantez</Text>
 
       <Button 
-        title="Oferta académica" 
-        onPress={() => mostrarAlerta("Carreras", "6 o 7")} 
+        title="Ir a Clases" 
+        onPress={() => mostrarAlerta("Tus Clases", "Lunes a Viernes")} 
       />
       
       <Button 
-        title="Ver Horarios" 
-        onPress={() => mostrarAlerta("Horario de hoy", "7:00 am a 12:00 pm.")} 
+        title="Mis Actividades" 
+        onPress={() => mostrarAlerta("Actividades pendientes", "Completar el reto de React Native.")} 
       />
       
       <Button 
-        title="Información de Contacto" 
-        onPress={() => mostrarAlerta("Contacto", "Llámanos al 099-999-9999")} 
+        title="Ver Recordatorios" 
+        onPress={() => mostrarAlerta("Recordatorios", "Mañana hay que besar a la Susy.")} 
       />
     </View>
   );
